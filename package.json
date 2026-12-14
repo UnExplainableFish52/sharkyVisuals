@@ -1,0 +1,7 @@
+{
+  "name": "sharky-visuals",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private browser-local Wireshark CSV investigation workspace",
+  "scripts": {"test": "node --test tests/core.test.cjs tests/worker.test.cjs tests/recipes.test.cjs", "serve": "python -m http.server 8080"}
+}
